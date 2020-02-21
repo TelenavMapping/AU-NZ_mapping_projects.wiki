@@ -3,6 +3,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Name        | OSM username           | 
 | ------------- |-------------| 
 | Gabriela Sinka | [gabis_telenav](http://www.openstreetmap.org/user/gabis_telenav) | 
+| Horea Meleg | [hoream_telenav](http://www.openstreetmap.org/user/hoream_telenav) | 
 | **Marina Deac | [marinad_telenav](http://www.openstreetmap.org/user/marinad_telenav) |
 | **Mihai Iepure | [mihaii_telenav](http://www.openstreetmap.org/user/mihaii_telenav) |
 | **Lacramioara Maghiar | [lacram_telenav](http://www.openstreetmap.org/user/lacram_telenav) | 
@@ -10,7 +11,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | **Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
 | **Marian Poara | [marianp_telenav](http://www.openstreetmap.org/user/marianp_telenav) | 
 | **Alina Negreanu | [alinan_telenav](http://www.openstreetmap.org/user/alinan_telenav) | 
-| Horea Meleg | [hoream_telenav](http://www.openstreetmap.org/user/hoream_telenav) | 
 | **Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
 | **Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | **Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
